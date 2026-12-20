@@ -2,8 +2,8 @@
 Hello Odin!
 
 
-Git Basics
-Introduction
+# Git Basics
+## Introduction
 
 In this lesson, we’ll cover common Git commands used to manage your projects and to upload your work onto GitHub. We refer to these commands as the basic Git workflow. When you’re using Git, these are the commands that you’ll use 70-80% of the time. If you can get these down, you’ll be more than halfway done mastering Git!
 Lesson overview
@@ -14,7 +14,7 @@ This section contains a general overview of topics that you will learn in this l
     How to get files to and from GitHub.
     How to take “snapshots” of your code.
 
-Assignment
+## Assignment
 Before you start!
 
     GitHub recently updated the way it names the default branch. This means you need to make sure you are using a recent version of git (2.28 or later). You can check your version by running: git --version
@@ -47,7 +47,7 @@ Create the repository
 
     This displays the URL of the repository you created on GitHub, which is the remote for your local copy. You may have also noticed the word origin at the start of the git remote -v output, which is the name of your remote connection. The name “origin” is both the default and the convention for the remote repository, but it could have just as easily been named “party-parrot” or “dancing-banana” (don’t worry about the details of “origin” for now; it will come up again near the end of this tutorial).
 
-Use the Git workflow
+## Use the Git workflow
 
     Create a new file in the git_test folder called “hello_world.txt” with the command touch hello_world.txt.
 
@@ -61,7 +61,7 @@ Use the Git workflow
 
     Type git log and look at the output. You should see an entry for your “Add hello_world.txt” commit. You will also see other details which include the author who made the commit and the date and time of when the commit was made. If your terminal is stuck in a screen with (END) at the bottom, just press “q” to escape. You can configure settings for this later, but don’t worry about it too much for now.
 
-Modify a file or two
+## Modify a file or two
 
     Open README.md in your text editor of choice. In this example, we will open the directory in Visual Studio Code by using the command code . inside your repository.
 
@@ -81,7 +81,7 @@ Modify a file or two
 
     Take one last look at your commit history by typing git log. You should now see three entries.
 
-Push your work to GitHub
+## Push your work to GitHub
 
 Finally, let’s upload your work to the GitHub repository you created at the start of this tutorial.
 
@@ -91,7 +91,7 @@ Finally, let’s upload your work to the GitHub repository you created at the st
 
     When you refresh your repository page on GitHub, you should see the README.md and hello_world.txt files that you just pushed there from your local machine.
 
-Avoid editing directly on GitHub
+## Avoid editing directly on GitHub
 
 When trying to make quick changes to the files in your repo, such as attempting to fix a typo in your README.md, you might be tempted to make this change directly via GitHub. However, it is best to avoid this, as it will cause issues that require more advanced Git knowledge than we want to go over at this stage (it is covered in a future lesson). For now, it is advised to make any changes via your local files, then commit and push them using Git commands in your terminal once ready.
 Cheatsheet
@@ -108,7 +108,7 @@ This is a reference list of the most commonly used Git commands. (You might cons
         git status
         git log
 
-The basic Git syntax is program | action | destination.
+## The basic Git syntax is program | action | destination.
 
 For example,
 
@@ -116,7 +116,7 @@ For example,
     git commit -m "message" is read as git | commit -m | "message"; and
     git status is read as git | status | (no destination).
 
-Git best practices
+## Git best practices
 
 There’s a lot to learn about using Git. But it is worth taking the time to highlight some best practices so that you can be a better collaborator. Git is not only helpful when collaborating with others. It’s also useful when working independently. You will be relying more and more on your own commit history in the future when revisiting old code.
 
